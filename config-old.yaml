@@ -1,0 +1,19 @@
+# config.yaml
+database:
+  host: "localhost"
+  port: 5432
+  database: "tsdb"
+  user: "postgres"
+  password: "password"
+
+processing:
+  archive_processed: true
+  minio_enabled: false
+  batch_size: 1000
+
+param_mappings:
+  temp: "temperature"
+  tmp: "temperature"
+  press: "pressure"
+  volt: "voltage"
+

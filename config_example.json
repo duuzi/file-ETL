@@ -1,0 +1,76 @@
+[
+  {
+    "code": "LJWNA01",
+    "name": "LJWNA01",
+    "processing_mode": "local",
+    "delay": 0,
+    "handler_mode":2,
+    "max_workers": 3,
+    "monitor_path": "monitor_path",
+    "process_exsit_files": false,
+    "reserve_file": true,
+    "analyze_file": true,
+    "save_basic_fields": true,
+    "archive": false,
+    "archive_path": "processed_archive",
+    "archive_error_path": "failed_archive",
+    "db_infos": [
+      {
+        "sequence": 1,
+        "name": "db1",
+        "type": 0,
+        "Enable": true,
+        "connection_string": "sqlite:///C:/Users\\ping.xie\\AppData\\Roaming\\DBeaverData\\workspace6\\.metadata\\sample-database-sqlite-1\\Chinook.db"
+      },
+      {
+        "sequence": 1,
+        "name": "db2",
+        "type": 0,
+        "Enable": true,
+        "connection_string": "sqlite:///C:/Users\\ping.xie\\AppData\\Roaming\\DBeaverData\\workspace6\\.metadata\\sample-database-sqlite-1\\Chinook.db"
+      }
+    ],
+    "parse_config": [
+      {
+        "sheetIndex": 0,
+        "sheetName": "Sheet1",
+        "excelColumnName": "列1",
+        "excelColumnIndex": 1,
+        "fieldName": "filed1",
+        "dbTableName": "table1",
+        "dbName": "db1",
+        "value": "2"
+      },
+      {
+        "sheetIndex": 1,
+        "sheetName": "Sheet2",
+        "excelColumnName": "列2",
+        "excelColumnIndex": 1,
+        "fieldName": "filed1",
+        "dbTableName": "table2",
+        "dbName": "db1",
+        "value": ""
+      },
+      {
+        "sheetIndex": 1,
+        "sheetName": "Sheet2",
+        "excelColumnName": "列3",
+        "excelColumnIndex": 3,
+        "fieldName": "filed2",
+        "dbTableName": "table2",
+        "dbName": "db1",
+        "value": ""
+      },
+      {
+        "sheetIndex": 1,
+        "sheetName": "Sheet2",
+        "excelColumnName": "列4",
+        "excelColumnIndex": 4,
+        "fieldName": "filed4",
+        "dbTableName": "table3",
+        "dbName": "db2",
+        "value": ""
+      }
+    ]
+  }
+]
